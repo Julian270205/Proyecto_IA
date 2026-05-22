@@ -1,0 +1,14 @@
+Acta de Reunión Técnica
+Fecha: 21 de May de 2026
+
+1.  **Desarrollo de la reunión**
+    La reunión técnica dio inicio con el objetivo de analizar el progreso y la productividad de los proyectos en curso, centrándose en las métricas de rendimiento y la consolidación de información. Se procedió a una revisión exhaustiva de los indicadores de desarrollo de software y su impacto en la planificación general del proyecto, estableciendo un marco para la evaluación continua.
+
+2.  **Contexto técnico**
+    El contexto técnico de la sesión giró en torno a la implementación de los Principios del Proceso de Software Personal (PSP) y la necesidad de una visión agregada de la productividad. Se revisaron los dashboards PSP individuales existentes, que proveen datos detallados sobre el tiempo dedicado por fase, los defectos registrados por tipo y las Líneas de Código (LOC) desarrolladas. La discusión abordó también las variaciones observadas en el Índice de Rendimiento del Costo (CPI) y el Índice de Rendimiento del Cronograma (SPI), elementos cruciales para la gestión eficaz de proyectos de ingeniería de sistemas.
+
+3.  **Discusión y decisiones**
+    Durante la discusión, se evaluaron las implicaciones de las variaciones identificadas en el CPI y el SPI, analizando las posibles causas y los efectos en la proyección del proyecto. Se consideró la fragmentación de la información de rendimiento al estar distribuida en dashboards individuales. Por lo tanto, se tomó la decisión estratégica de unificar esta información. Específicamente, se resolvió que la líder de proyecto, Juliana Perez, será la responsable de consolidar los tres dashboards PSP individuales en un reporte grupal unificado, el cual incluirá el tiempo total por fase acumulado, la agregación de defectos por tipo y la LOC real del proyecto completo.
+
+4.  **Acuerdos y siguientes pasos**
+    Se acordó formalmente la creación de un dashboard PSP grupal integral. Este reporte consolidado proporcionará una visión unificada del progreso y la eficiencia del equipo. Se estableció que este reporte incluirá métricas clave como el tiempo total por fase acumulado, una clasificación agregada de los defectos por tipo identificados a lo largo del proyecto, y el recuento total de Líneas de Código (LOC) real para el proyecto completo. La líder Juliana Perez procederá con la elaboración y presentación de este informe consolidado, marcando un paso hacia una monitorización más eficiente y centralizada del rendimiento del equipo.

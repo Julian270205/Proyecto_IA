@@ -1,0 +1,15 @@
+**Acta Técnica**
+
+**Fecha:** 21 de May de 2026
+
+**1. Desarrollo de la reunión**
+Se llevó a cabo una sesión de trabajo con el propósito de analizar aspectos fundamentales de la calidad del software y la gestión de la deuda técnica en el ámbito de los proyectos actuales. La discusión se centró en la identificación y la estrategia de mitigación de defectos a lo largo del ciclo de desarrollo.
+
+**2. Contexto técnico**
+La sesión abordó la naturaleza y el impacto de los defectos PSP tipo 40 a 60, que típicamente corresponden a errores de asignación, de chequeo y de datos, y su incidencia en las distintas fases del proceso de desarrollo. Se enfatizó la importancia de la fase de remoción como un indicador crítico de la efectividad de las prácticas de calidad. Se observó una acumulación particular de defectos relacionados con la asignación y el chequeo en el ORM de Django durante la fase de Codificación. Esta situación contribuye directamente a la deuda técnica activa, generando la necesidad de una gestión proactiva para mantener la integridad del sistema.
+
+**3. Discusión y decisiones**
+Se analizó en profundidad cómo la detección tardía de defectos PSP tipo 40-60, y específicamente la acumulación en la fase de Codificación, impacta la estabilidad del producto y la eficiencia general del equipo. Se determinó que una intervención temprana en el ciclo de vida de desarrollo es crucial para evitar mayores complejidades y costos de corrección. Como resultado de esta evaluación, se estableció una política de control de calidad estricta: todos los defectos clasificados con Severidad 1 y Severidad 2 deberán ser cerrados obligatoriamente antes de cualquier proceso de fusión a la rama principal (*main*). Esta medida tiene como objetivo principal asegurar la solidez y la calidad intrínseca del código base.
+
+**4. Acuerdos y siguientes pasos**
+Se formaliza la directriz de priorizar la detección y corrección de los defectos PSP tipo 40-60, prestando especial atención a aquellos identificados en el ORM de Django, con el fin de optimizar su remoción en las etapas más tempranas del desarrollo. Se reafirma la decisión de implementar el cierre de todos los defectos de Severidad 1 y 2 como un requisito ineludible previo a cualquier operación de *merge* a la rama *main*, consolidándose como un pilar fundamental de la estrategia de aseguramiento de la calidad en los proyectos de Ingeniería de Sistemas.

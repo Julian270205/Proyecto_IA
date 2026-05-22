@@ -1,0 +1,15 @@
+ACTA DE REUNIÓN TÉCNICA
+
+Fecha: 21 de Mayo de 2026
+
+1. Desarrollo de la reunión
+El 21 de mayo de 2026, se llevó a cabo una reunión de carácter técnico con el objetivo principal de definir aspectos cruciales del proyecto, incluyendo la planificación de los plazos de desarrollo, la identificación de las herramientas tecnológicas a emplear y la formulación de una estrategia inicial para las pruebas del sistema. La sesión facilitó la discusión sobre estos puntos clave, permitiendo alcanzar conclusiones operativas para la siguiente fase del proyecto.
+
+2. Contexto técnico
+Se estableció la pila tecnológica fundamental para el desarrollo del proyecto. La plataforma Django ha sido designada como el orquestador principal del sistema, encargándose de la gestión de la lógica de negocio, los modelos de datos y la estructuración de formularios. Para la interfaz de usuario y la presentación de la información, se utilizarán HTML y CSS para definir la estructura y el estilo de los templates, mientras que JavaScript se implementará para aportar interactividad y funcionalidad en el lado del cliente.
+
+3. Discusión y decisiones
+Durante la reunión, se procedió a la concertación del tiempo estimado para la fase de desarrollo. Se determinó un plazo de un mes para completar el grueso de las tareas de implementación. Adicionalmente, se abordó la estrategia de aseguramiento de la calidad, designando a Samuel Orozco como el especialista responsable de la ejecución de las pruebas. Este nombramiento busca garantizar un enfoque estructurado y dedicado a la validación del sistema.
+
+4. Acuerdos y siguientes pasos
+Se acordó que el periodo de desarrollo del proyecto será de un mes, empleando Django como framework principal y HTML, CSS y JavaScript para la capa de presentación. Samuel Orozco, quien ha sido designado para liderar la fase de pruebas, solicitó un plazo de dos semanas para la recopilación de la información y los recursos necesarios, con el fin de establecer las bases para una ejecución efectiva y exhaustiva de los procesos de testing.

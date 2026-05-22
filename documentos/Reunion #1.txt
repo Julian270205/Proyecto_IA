@@ -1,0 +1,15 @@
+**Acta de Reunión Técnica**
+
+**Fecha**: 21 de Mayo de 2026
+
+**1. Desarrollo de la reunión**
+La reunión fue convocada para realizar un control exhaustivo del cronograma del proyecto y evaluar la progresión actual en relación con las estimaciones iniciales. El objetivo principal fue abordar la desviación observada en el avance y determinar las acciones correctivas necesarias para la gestión del proyecto, en el marco de la metodología PSP (Personal Software Process).
+
+**2. Contexto técnico**
+De acuerdo con la planificación inicial del proyecto, la fecha de cierre estimada para las actividades en curso era el 17 de mayo de 2026. Al día de la fecha, 21 de mayo de 2026, se constata una variación respecto a esta estimación. Esta desviación temporal requiere una revisión formal de las métricas del proyecto y una adecuación del plan de trabajo para reflejar la realidad operativa actual, impactando directamente en la estimación PSP.
+
+**3. Discusión y decisiones**
+Durante la sesión, se analizó la diferencia entre la fecha estimada y la fecha actual, identificando la magnitud de la variación en la estimación PSP. La discusión se centró en la implicancia de este desfase en el cronograma general del proyecto y en la necesidad imperante de un replanning. Se determinó de manera unánime la obligatoriedad de registrar formalmente esta variación en el Resumen PSP del proyecto. Adicionalmente, se estableció la necesidad de ajustar la fecha de cierre real del proyecto para reflejar con precisión el nuevo estado de avance, asegurando la integridad de los datos de seguimiento.
+
+**4. Acuerdos y siguientes pasos**
+Como resultado de la discusión, se acordó la actualización inmediata del Resumen PSP, incorporando la variación detectada en la estimación original. Asimismo, se resolvió ajustar la fecha de cierre real del proyecto para alinearse con el progreso observado. La implementación de estos ajustes y la consiguiente revisión del plan de trabajo son responsabilidad del equipo en su totalidad, asegurando una gestión coherente y transparente de la información del proyecto. La fase de replanning se iniciará con base en estos nuevos parámetros.

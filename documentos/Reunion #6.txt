@@ -1,0 +1,15 @@
+**Acta de Reunión Técnica**
+
+**Fecha:** 21 de Mayo de 2026
+
+**1. Desarrollo de la reunión**
+Se llevó a cabo una reunión para abordar el cierre del proceso Personal Software Process (PSP), la planificación de la entrega formal al cliente/docente y la identificación de lecciones aprendidas relevantes para el equipo de Ingeniería de Sistemas. El encuentro facilitó la revisión del progreso final del proyecto y la consolidación de los pasos necesarios para su conclusión y documentación.
+
+**2. Contexto técnico**
+La fase actual del proyecto contempla la finalización de todas las actividades de desarrollo bajo la metodología PSP, preparando el artefacto final para su presentación. Es imperativo asegurar la completitud y trazabilidad del proceso documentado, lo cual incluye la recopilación de todos los registros generados. Asimismo, se reconoce la importancia de evaluar el desempeño del equipo y la precisión de las estimaciones iniciales, elementos clave para la mejora continua en la gestión de futuros proyectos de software.
+
+**3. Discusión y decisiones**
+Durante la sesión, se analizó el estado actual de los artefactos del proyecto y la preparación para la entrega. Se determinó formalmente una nueva fecha para la entrega final al cliente/docente, estableciéndola para el 26 de Mayo de 2026. Se acordó que el registro PSP completo constituirá una evidencia fundamental del proceso de desarrollo, y su inclusión en el paquete de entrega es obligatoria. Además, se decidió que cada ingeniero procederá a firmar su hoja de Resumen PSP individual como constancia de su contribución y seguimiento. Finalmente, se debatió sobre la variación identificada entre la estimación inicial y el esfuerzo real incurrido, estableciéndose la necesidad de documentar esta discrepancia como una lección aprendida de alta relevancia para la mejora de futuras estimaciones en proyectos subsiguientes.
+
+**4. Acuerdos y siguientes pasos**
+Los acuerdos alcanzados formalizan la nueva fecha de entrega para el 26 de Mayo de 2026. Se procederá con la compilación del registro PSP completo, el cual será incorporado como parte integral de la documentación de entrega del proyecto. Cada miembro del equipo se asegurará de firmar su correspondiente hoja de Resumen PSP. La variación de estimación identificada será documentada detalladamente como una lección aprendida clave, con el objetivo de optimizar la precisión en la planificación de proyectos futuros. Estos pasos aseguran una finalización estructurada y una capitalización del conocimiento adquirido durante el ciclo de vida del proyecto.

@@ -1,0 +1,14 @@
+**Acta de Reunión Técnica - Ingeniería de Sistemas**
+**Fecha:** 21 de May de 2026
+
+**1. Desarrollo de la reunión**
+La reunión fue convocada para analizar la distribución de las actividades en curso dentro del equipo de ingeniería, con un enfoque particular en la asignación de recursos a las diferentes fases del ciclo de desarrollo de software. Se procedió a una revisión sistemática de los datos operativos para identificar tendencias en la carga de trabajo y en la dedicación temporal del personal.
+
+**2. Contexto técnico**
+Se presentó un análisis detallado sobre el tiempo registrado por cada ingeniero en las distintas fases del proyecto, con énfasis en la diferenciación entre las actividades de Diseño y las de Codificación. Los logs de tiempo evidenciaron que ciertos miembros del equipo concentran un porcentaje significativo de su jornada laboral en tareas de codificación. Específicamente, se ha identificado una situación en la que la dedicación a la codificación excede el 60% del tiempo total, mientras que las actividades de diseño representan menos del 10% del mismo período. Esta disparidad ha sido señalada como un indicador de potencial "deuda de diseño", implicando una posible insuficiencia en la planificación y la especificación previas a la implementación.
+
+**3. Discusión y decisiones**
+La discusión se centró en las implicaciones de la deuda de diseño detectada y su impacto potencial en la calidad y la mantenibilidad del software. Se examinaron las causas subyacentes de la desproporción en la asignación de tiempo entre diseño y codificación. Tras considerar el estado actual del proyecto y los objetivos del próximo sprint de cierre, se tomó la decisión unánime de implementar medidas para balancear la distribución del tiempo. Esto implica una reorientación estratégica para incrementar la inversión en actividades de diseño, asegurando una base más sólida para las fases de implementación restantes.
+
+**4. Acuerdos y siguientes pasos**
+Se establece la necesidad de reajustar la planificación del trabajo para el sprint de cierre, priorizando las tareas de diseño para mitigar la deuda identificada. El balanceo de la carga de trabajo entre diseño y codificación será un objetivo principal. Para ello, se procederá a la elaboración de un plan de acción que facilite la reasignación de esfuerzos y la focalización en la fase de diseño durante el período subsiguiente, garantizando una transición más estructurada hacia la finalización del proyecto.
